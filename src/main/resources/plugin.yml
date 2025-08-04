@@ -1,0 +1,8 @@
+name: EssEverywhere
+version: 1.0-SNAPSHOT
+main: com.kojitadokoro114.esseverywhere.EssEverywhere
+api-version: 1.13
+authors:
+  - KojiTadokoro114
+loadbefore:
+  - Essentials
